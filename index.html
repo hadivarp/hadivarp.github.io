@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hadi — working crypto tools, built in 48 hours</title>
+<meta name="description" content="Bots, dashboards and scrapers for crypto teams. Fixed price, 150 to 300 dollars, half upfront in ETH or SOL. Three working demos you can open and test before you pay anything.">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<nav class="topnav" aria-label="Main">
+  <a class="topnav-mark" href="#top">Hadi</a>
+  <div class="topnav-right">
+    <a class="topnav-link" href="#contact">Start a job</a>
+  </div>
+</nav>
+
+<main id="top">
+
+  <!-- the counter: one lit object, the wide wordmark under it, then the terms -->
+  <section class="hero">
+    <div class="hero-object">
+      <div class="lookup-card" data-ui>
+        <p class="lookup-eyebrowless">Read any wallet</p>
+        <form id="lookup">
+          <label class="sr-only" for="addr">Wallet address</label>
+          <div class="lookup-row">
+            <input id="addr" type="text" spellcheck="false" autocomplete="off" value="0xAb5801a7D398351b8bE11C439e05C5B3259aeC9B">
+            <button type="submit" id="go">Read</button>
+          </div>
+        </form>
+        <p class="lookup-out" id="out">Press Read.</p>
+      </div>
+    </div>
+
+    <p class="wordmark" aria-hidden="true">HADI</p>
+    <h1 class="hero-line">Crypto tools, built in 48 hours</h1>
+
+    <div class="hero-terms">
+      <span>Bots · dashboards · scrapers</span>
+      <a class="action" href="#contact"><span>$150–300, fixed</span></a>
+      <span>Half upfront in ETH or SOL</span>
+    </div>
+  </section>
+
+  <!-- work: three full panels, the same title row at the midline of each -->
+  <section id="work" aria-labelledby="h-work">
+    <h2 class="sr-only" id="h-work">Work you can open right now</h2>
+
+    <article class="plate">
+      <img src="assets/shots/dashboard.png" alt="The Ledger Window dashboard showing a real Ethereum wallet worth $24,872 with its composition and recent transactions." loading="lazy" width="1440" height="900">
+      <div class="plate-row">
+        <span class="plate-meta">Dashboard</span>
+        <h3 class="plate-title"><a href="https://hadivarp.github.io/onchain-portfolio-dashboard/">Ledger Window</a></h3>
+        <span class="plate-fact">Live mainnet data, no keys</span>
+      </div>
+    </article>
+
+    <article class="plate">
+      <img src="assets/shots/bot.png" alt="The Price Alert Bot demo parsing a command and answering with the live bitcoin price." loading="lazy" width="1440" height="900">
+      <div class="plate-row">
+        <span class="plate-meta">Telegram bot</span>
+        <h3 class="plate-title"><a href="https://hadivarp.github.io/crypto-price-alert-bot/">Price Alert Bot</a></h3>
+        <span class="plate-fact">Fires on the crossing, not the level</span>
+      </div>
+    </article>
+
+    <article class="plate">
+      <img src="assets/shots/scraper.png" alt="The Scrape to Sheets results page listing sixty rows collected from three catalogue pages." loading="lazy" width="1440" height="900">
+      <div class="plate-row">
+        <span class="plate-meta">Automation</span>
+        <h3 class="plate-title"><a href="https://hadivarp.github.io/scrape-to-sheets/">Scrape to Sheets</a></h3>
+        <span class="plate-fact">Zero packages installed</span>
+      </div>
+    </article>
+  </section>
+
+
+  <section class="runband" aria-labelledby="h-run">
+    <h2 id="h-run">Sixty rows, nine seconds, nothing installed</h2>
+    <video src="assets/shots/scraper-run.mp4" poster="assets/shots/scraper-run-poster.png"
+           width="920" height="300" muted loop autoplay playsinline
+           aria-label="A terminal running the scraper across three catalogue pages and writing sixty rows to CSV."></video>
+    <p class="runband-cap">The scraper, recorded as it ran. No staging: the timings in the recording are the timings of the run.</p>
+  </section>
+
+  <!-- how it works: the moments of a job -->
+  <section class="moments" id="how" aria-labelledby="h-how">
+    <h2 id="h-how" class="moments-head">How a job runs</h2>
+    <div class="moments-row" id="mrow">
+      <div class="moment"><p class="moment-cap">You send the brief</p><p class="moment-body">A paragraph is enough. What it should do, where it runs, what it talks to.</p><div class="moment-space" style="height:92px"></div><img class="moment-figure" src="assets/shots/frag-chat.png" width="560" height="700" loading="lazy" alt="The bot's chat, answering a command with a live bitcoin price."></div>
+      <div class="moment"><p class="moment-cap">I quote, once</p><p class="moment-body">One fixed number between $150 and $300, and what it includes. No hourly creep.</p><div class="moment-space" style="height:124px"></div><img class="moment-figure" src="assets/shots/frag-value.png" width="560" height="700" loading="lazy" alt="The dashboard's portfolio value card reading a real Ethereum wallet."></div>
+      <div class="moment"><p class="moment-cap">Half upfront</p><p class="moment-body">Straight to a wallet, ETH or SOL. No platform, no escrow fee, no account to open.</p><div class="moment-space" style="height:80px"></div><img class="moment-figure" src="assets/shots/frag-prices.png" width="560" height="700" loading="lazy" alt="The bot's live price table across eight pairs."></div>
+      <div class="moment"><p class="moment-cap">Two days of building</p><p class="moment-body">You get a working link the first evening, not a status report on the last day.</p><div class="moment-space" style="height:136px"></div><img class="moment-figure" src="assets/shots/frag-term.png" width="560" height="700" loading="lazy" alt="A terminal running the scraper across three catalogue pages."></div>
+      <div class="moment"><p class="moment-cap">You run it yourself</p><p class="moment-body">Source, README and the deploy steps. It is yours; nothing phones home to me.</p><div class="moment-space" style="height:68px"></div><img class="moment-figure" src="assets/shots/frag-rows.png" width="560" height="700" loading="lazy" alt="The scraper's results table listing the rows it collected."></div>
+      <div class="moment"><p class="moment-cap">The rest on delivery</p><p class="moment-body">Paid when it works. Small fixes in the week after are part of the price.</p><div class="moment-space" style="height:108px"></div><img class="moment-figure" src="assets/shots/frag-hold.png" width="560" height="700" loading="lazy" alt="The dashboard's holdings table with amounts and values."></div>
+    </div>
+  </section>
+
+  <!-- the price, very large -->
+  <section class="pricing" id="pricing" aria-labelledby="h-price">
+    <div class="pricing-left">
+      <h2 id="h-price">One price, agreed first</h2>
+      <p>Most jobs land at $200. A bot that watches one thing is nearer $150; a dashboard reading several chains is nearer $300. You hear the number before anything starts, and it does not move.</p>
+    </div>
+    <div class="pricing-right">
+      <p class="figure"><span class="figure-cur">$</span><span class="figure-num">150</span><span class="figure-per">to 300</span></p>
+      <ul class="includes">
+        <li>Delivered in 48 hours</li>
+        <li>Source and README, yours to keep</li>
+        <li>A week of small fixes included</li>
+        <li>Half upfront, half when it works</li>
+      </ul>
+      <a class="action action--block" href="#contact">Start a job</a>
+    </div>
+  </section>
+
+  <!-- contact: one prompt, one way through -->
+  <section class="contact" id="contact" aria-labelledby="h-contact">
+    <h2 id="h-contact" class="contact-head">Start a job</h2>
+    <p class="contact-prompt">
+      <span class="contact-prompt-dim">Tell me what it should do.</span>
+      <span class="contact-prompt-ink">You get a number back the same day.</span>
+    </p>
+    <a class="contact-link" href="https://t.me/hadivarp" id="tg">
+      <span class="contact-handle">t.me/hadivarp</span>
+      <span class="contact-go" aria-hidden="true">&#8594;</span>
+    </a>
+    <p class="contact-note">Telegram is quickest. Say what it should do, what it reads from, and when you need it.</p>
+    <div class="contact-rows">
+      <div><span class="crl">Code</span><span class="crv"><a href="https://github.com/hadivarp">github.com/hadivarp</a></span></div>
+      <div><span class="crl">Paid in</span><span class="crv">ETH · SOL · BTC</span></div>
+      <div><span class="crl">Working hours</span><span class="crv">UTC+3:30, replies within a few hours</span></div>
+    </div>
+  </section>
+
+  <footer class="pagefoot">
+    <span>Hadi builds crypto tools</span>
+    <span class="pagefoot-links">
+      <a href="https://hadivarp.github.io/onchain-portfolio-dashboard/">Dashboard</a>
+      <a href="https://hadivarp.github.io/crypto-price-alert-bot/">Bot</a>
+      <a href="https://hadivarp.github.io/scrape-to-sheets/">Scraper</a>
+    </span>
+    <span>2026</span>
+  </footer>
+</main>
+
+<script src="assets/page.js"></script>
+</body>
+</html>
