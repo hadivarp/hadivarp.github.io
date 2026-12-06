@@ -53,6 +53,7 @@ async function read(addr) {
 /* ---------- entrances: each part of a section, staggered ---------- */
 function entrances() {
   const groups = $$('.moments-head, .moment, .runband h2, .runband video, .runband-cap, '
+    + '.games-head, .games-sub, .gcard, '
     + '.pricing-left h2, .pricing-left p, .figure, .includes li, .pricing .action, '
     + '.contact-head, .contact-prompt, .contact-link, .contact-note, .contact-rows > div, .plate-row');
 
