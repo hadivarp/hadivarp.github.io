@@ -83,6 +83,35 @@
   </section>
 
 
+  <!-- in progress: a text card, no screenshot — this one runs headless -->
+  <section class="build" id="build" aria-labelledby="h-build">
+    <p class="build-eyebrow">In progress</p>
+    <h2 id="h-build" class="build-head">Pool Scout</h2>
+    <p class="build-note">
+      A risk scout for newly created Solana liquidity pools. It screens every new pool against nine
+      rules — mint and freeze authority read straight from chain state, Token-2022 extensions,
+      liquidity, holder spread, deployer history, early trade patterns — and posts a short brief
+      explaining each flag. Every finding carries the exact data field and value that produced it,
+      so a score can always be traced back to the response it came from, and a rule whose input is
+      missing reports itself as not evaluated rather than as a pass.
+    </p>
+    <p class="build-note">
+      Scoring is only half of it. Each pool is re-checked at one, six and twenty-four hours and
+      labelled against what actually happened to it, so the rules are measured against real rug
+      pulls instead of against how often they fire.
+    </p>
+    <dl class="build-facts">
+      <div><dt>Stack</dt><dd>TypeScript · Node · PostgreSQL · Solana RPC · Telegram</dd></div>
+      <div><dt>Running</dt><dd>Every five minutes, with outcome checks alongside</dd></div>
+      <div><dt>So far</dt><dd><span class="build-n">528</span> pools screened, <span class="build-n">4409</span> findings stored</dd></div>
+    </dl>
+    <p class="build-foot">
+      <a class="build-link" href="https://github.com/hadivarp/pool-scout">github.com/hadivarp/pool-scout &#8594;</a>
+      <span class="build-cap">Measured results follow once the first full day of outcomes closes.</span>
+    </p>
+  </section>
+
+
   <section class="runband" aria-labelledby="h-run">
     <h2 id="h-run">Sixty rows, nine seconds, nothing installed</h2>
     <video src="assets/shots/scraper-run.mp4" poster="assets/shots/scraper-run-poster.png"
