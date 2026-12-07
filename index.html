@@ -1,263 +1,215 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hadi — working crypto tools, built in 48 hours</title>
-<meta name="description" content="Bots, dashboards, scrapers and browser games. Fixed price, 150 to 300 dollars, half upfront in ETH or SOL. Six working demos you can open and test before you pay anything.">
+<title>Hadi — Backend and fraud detection engineer</title>
+<meta name="description" content="Seven years on backend systems. Since 2020, fraud detection for an online gaming platform: rules engines, statistics and production monitoring over millions of records. Python, Node.js, PostgreSQL, ClickHouse.">
 <link rel="preconnect" href="https://api.fontshare.com">
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+<!-- taste-skill-ignore: the mono face is used only inside <code>, for the literal field values the page is about -->
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/home.css">
 </head>
 <body>
 
-<nav class="topnav" aria-label="Main">
-  <a class="topnav-mark" href="#top">Hadi</a>
-  <div class="topnav-right">
-    <a class="topnav-link" href="#contact">Start a job</a>
+<header class="bar wrap">
+  <div class="bar-in">
+    <a class="bar-name" href="./">Hadi</a>
+    <nav class="bar-links" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#about">What I do</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </div>
-</nav>
+</header>
 
-<main id="top">
+<main>
 
-  <!-- the counter: one lit object, the wide wordmark under it, then the terms -->
-  <section class="hero">
-    <div class="hero-object">
-      <div class="lookup-card" data-ui>
-        <p class="lookup-eyebrowless">Read any wallet</p>
-        <form id="lookup">
-          <label class="sr-only" for="addr">Wallet address</label>
-          <div class="lookup-row">
-            <input id="addr" type="text" spellcheck="false" autocomplete="off" value="0xAb5801a7D398351b8bE11C439e05C5B3259aeC9B">
-            <button type="submit" id="go">Read</button>
-          </div>
-        </form>
-        <p class="lookup-out" id="out">Press Read.</p>
+  <!-- the first screen: the claim on the left, the figures that back it on the right -->
+  <section class="hero wrap" aria-labelledby="h-hero">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <h1 id="h-hero" class="rise">Backend and fraud detection engineer</h1>
+        <p class="lede rise">Seven years on backend systems. Since 2020, fraud detection for an online gaming platform.</p>
+        <p class="rise">Rules engines, statistics and production monitoring over millions of transaction records. I build the part that has to be right when nobody is watching it, and that can explain afterwards why it decided what it decided.</p>
+        <p class="hero-do rise">
+          <a class="btn" href="mailto:hadivarp@gmail.com">hadivarp@gmail.com</a>
+          <a class="link" href="https://t.me/hadivarp">Telegram</a>
+        </p>
+        <p class="note rise">Python · Node.js and TypeScript · PostgreSQL · ClickHouse</p>
       </div>
-    </div>
 
-    <p class="wordmark" aria-hidden="true">HADI</p>
-    <h1 class="hero-line">Crypto tools, built in 48 hours</h1>
-
-    <div class="hero-terms">
-      <span>Bots · dashboards · scrapers</span>
-      <a class="action" href="#contact"><span>$150–300, fixed</span></a>
-      <span>Half upfront in ETH or SOL</span>
+      <div class="hero-facts rise">
+        <h2 id="h-measured" class="facts-head">What that comes to</h2>
+        <table class="facts">
+          <caption class="note">The fraud engine, 2020 to now</caption>
+          <tbody>
+            <tr><th scope="row">Fraud rules in the engine</th><td class="n">17</td></tr>
+            <tr><th scope="row">Records they run over</th><td class="n">1.9M+</td></tr>
+            <tr><th scope="row">Largest pattern one investigation surfaced</th><td class="n">$419K</td></tr>
+            <tr><th scope="row">Automated tests behind it</th><td class="n">2,200+</td></tr>
+            <tr><th scope="row">False positives cut with</th><td class="n">Wilson intervals</td></tr>
+            <tr><th scope="row">Watched in production by</th><td class="n">Prometheus, Telegram</td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 
-  <!-- work: three full panels, the same title row at the midline of each -->
-  <section id="work" aria-labelledby="h-work">
-    <h2 class="sr-only" id="h-work">Work you can open right now</h2>
+  <!-- the work: one project given room, then the ledger -->
+  <section class="section wrap" id="work" aria-labelledby="h-work">
+    <div class="col col--set">
+      <h2 id="h-work" class="rise">Work you can open</h2>
+      <p class="rise">Four things running right now. The first is the one that carries the method.</p>
+    </div>
 
-    <article class="plate">
-      <img src="assets/shots/dashboard.png" alt="The Ledger Window dashboard showing a real Ethereum wallet worth $24,872 with its composition and recent transactions." loading="lazy" width="1440" height="900">
-      <div class="plate-row">
-        <span class="plate-meta">Dashboard</span>
-        <h3 class="plate-title"><a href="https://hadivarp.github.io/onchain-portfolio-dashboard/">Ledger Window</a></h3>
-        <span class="plate-fact">Live mainnet data, no keys</span>
+    <article class="lead-work rise" aria-labelledby="h-ps">
+      <div class="lead-work-text col--set">
+        <h3 id="h-ps">Pool Scout</h3>
+        <p>A risk engine for newly created Solana liquidity pools. Nine rules screen every new pool and it posts a short brief explaining each flag.</p>
+        <p><strong>What it proves.</strong> Every finding carries the exact field and value that produced it, so a score can be traced back to the response it came from. A rule whose input is missing reports itself as not evaluated, never as a pass, so a dead data source cannot read as a clean result.</p>
+        <p>Each pool is then re-checked at one, six and twenty-four hours and labelled against what actually happened to it, so the rules are measured against real rug pulls rather than against how often they fire.</p>
+        <p class="work-meta">TypeScript · Node · PostgreSQL · Solana RPC · Telegram</p>
+        <p class="work-links"><a class="link" href="https://github.com/hadivarp/pool-scout">Source on GitHub</a></p>
       </div>
+      <figure class="lead-work-shot">
+        <img src="assets/shots/poolscout-brief.png" width="760" height="560" loading="lazy"
+             alt="A Pool Scout brief in Telegram: a pool scored 54 of 100, each flag followed by the field and value behind it, and a line naming the rules that could not be evaluated.">
+        <figcaption>A brief it sent on 7 December. Under every flag is the field it read and the value it found.</figcaption>
+      </figure>
     </article>
 
-    <article class="plate">
-      <img src="assets/shots/bot.png" alt="The Price Alert Bot demo parsing a command and answering with the live bitcoin price." loading="lazy" width="1440" height="900">
-      <div class="plate-row">
-        <span class="plate-meta">Telegram bot</span>
-        <h3 class="plate-title"><a href="https://hadivarp.github.io/crypto-price-alert-bot/">Price Alert Bot</a></h3>
-        <span class="plate-fact">Fires on the crossing, not the level</span>
+    <!-- the live thing: the page's claim, made touchable with real output -->
+    <div class="evidence col--set rise" id="evidence">
+      <h3 id="h-ev">Follow one score to its evidence</h3>
+      <p class="note">A real assessment. Choose a rule to see what it read and what it decided.</p>
+      <div class="ev-head">
+        <span class="ev-name">sol (rip jetta)</span>
+        <span class="ev-score">risky · 54 of 100</span>
       </div>
-    </article>
-
-    <article class="plate">
-      <img src="assets/shots/scraper.png" alt="The Scrape to Sheets results page listing sixty rows collected from three catalogue pages." loading="lazy" width="1440" height="900">
-      <div class="plate-row">
-        <span class="plate-meta">Automation</span>
-        <h3 class="plate-title"><a href="https://hadivarp.github.io/scrape-to-sheets/">Scrape to Sheets</a></h3>
-        <span class="plate-fact">Zero packages installed</span>
+      <div class="ev-grid">
+        <ul class="ev-rules" role="list"></ul>
+        <div class="ev-detail"></div>
       </div>
-    </article>
+      <noscript><p class="note">Every rule and its evidence is listed in the brief above.</p></noscript>
+    </div>
+
+    <h3 class="ledger-head col--set rise">Three smaller ones, all live</h3>
+    <ol class="ledger" role="list">
+
+      <li class="ledger-row rise">
+        <div class="ledger-text">
+          <h4>Ledger Window</h4>
+          <p>Paste an Ethereum or Solana address and read its balances, holdings and recent activity straight from public RPCs.</p>
+          <p class="work-meta"><strong>Proves:</strong> live chain data in the browser with no keys, no accounts and no server of mine in the path.</p>
+          <p class="work-meta">JavaScript · Blockscout · Solana RPC · CoinGecko</p>
+          <p class="work-links"><a class="link" href="onchain-portfolio-dashboard/">Open it</a> <a class="link" href="https://github.com/hadivarp/onchain-portfolio-dashboard">Source</a></p>
+        </div>
+        <figure class="ledger-shot">
+          <img src="assets/shots/dashboard.png" width="1440" height="900" loading="lazy"
+               alt="Ledger Window reading a real Ethereum wallet: portfolio value, what it is made of, holdings and recent activity.">
+        </figure>
+      </li>
+
+      <li class="ledger-row rise">
+        <div class="ledger-text">
+          <h4>Price Alert Bot</h4>
+          <p>A Telegram bot that watches eight pairs and messages you the moment one crosses a line you set.</p>
+          <p class="work-meta"><strong>Proves:</strong> a monitoring loop that fires on the crossing rather than the level, so a price sitting above your threshold does not alert you every minute.</p>
+          <p class="work-meta">Node.js · Telegram Bot API · CoinGecko · no dependencies</p>
+          <p class="work-links"><a class="link" href="crypto-price-alert-bot/">Open it</a> <a class="link" href="https://github.com/hadivarp/crypto-price-alert-bot">Source</a></p>
+        </div>
+        <figure class="ledger-shot">
+          <img src="assets/shots/bot.png" width="1440" height="900" loading="lazy"
+               alt="The Price Alert Bot demo: a command typed into a chat, the bot confirming what it will watch, and a live price table beside it.">
+        </figure>
+      </li>
+
+      <li class="ledger-row rise">
+        <div class="ledger-text">
+          <h4>Scrape to Sheets</h4>
+          <p>A config file describes the page; the scraper writes CSV or appends to a Google Sheet.</p>
+          <p class="work-meta"><strong>Proves:</strong> extraction driven by configuration rather than by code per site, on the Python standard library alone.</p>
+          <p class="work-meta">Python standard library · CSV · Google Sheets</p>
+          <p class="work-links"><a class="link" href="scrape-to-sheets/">Open it</a> <a class="link" href="https://github.com/hadivarp/scrape-to-sheets">Source</a></p>
+        </div>
+        <figure class="ledger-shot">
+          <video src="assets/shots/scraper-run.mp4" poster="assets/shots/scraper-run-poster.png"
+                 width="920" height="300" muted loop autoplay playsinline
+                 aria-label="A terminal running the scraper across three catalogue pages and writing sixty rows to CSV."></video>
+          <figcaption>The scraper recorded as it ran. Sixty rows from three pages, nothing installed.</figcaption>
+        </figure>
+      </li>
+
+    </ol>
   </section>
 
-
-  <!-- in progress: a text card, no screenshot — this one runs headless -->
-  <section class="build" id="build" aria-labelledby="h-build">
-    <p class="build-eyebrow">In progress</p>
-    <h2 id="h-build" class="build-head">Pool Scout</h2>
-    <p class="build-note">
-      A risk scout for newly created Solana liquidity pools. It screens every new pool against nine
-      rules — mint and freeze authority read straight from chain state, Token-2022 extensions,
-      liquidity, holder spread, deployer history, early trade patterns — and posts a short brief
-      explaining each flag. Every finding carries the exact data field and value that produced it,
-      so a score can always be traced back to the response it came from, and a rule whose input is
-      missing reports itself as not evaluated rather than as a pass.
-    </p>
-    <p class="build-note">
-      Scoring is only half of it. Each pool is re-checked at one, six and twenty-four hours and
-      labelled against what actually happened to it, so the rules are measured against real rug
-      pulls instead of against how often they fire.
-    </p>
-    <dl class="build-facts">
-      <div><dt>Stack</dt><dd>TypeScript · Node · PostgreSQL · Solana RPC · Telegram</dd></div>
-      <div><dt>Running</dt><dd>Every five minutes, with outcome checks alongside</dd></div>
-      <div><dt>So far</dt><dd><span class="build-n">528</span> pools screened, <span class="build-n">4409</span> findings stored</dd></div>
-    </dl>
-    <p class="build-foot">
-      <a class="build-link" href="https://github.com/hadivarp/pool-scout">github.com/hadivarp/pool-scout &#8594;</a>
-      <span class="build-cap">Measured results follow once the first full day of outcomes closes.</span>
-    </p>
-  </section>
-
-
-  <section class="runband" aria-labelledby="h-run">
-    <h2 id="h-run">Sixty rows, nine seconds, nothing installed</h2>
-    <video src="assets/shots/scraper-run.mp4" poster="assets/shots/scraper-run-poster.png"
-           width="920" height="300" muted loop autoplay playsinline
-           aria-label="A terminal running the scraper across three catalogue pages and writing sixty rows to CSV."></video>
-    <p class="runband-cap">The scraper, recorded as it ran. No staging: the timings in the recording are the timings of the run.</p>
-  </section>
-
-  <!-- games: the same two days, pointed at something harder -->
-  <section class="games" id="games" aria-labelledby="h-games">
-    <h2 id="h-games" class="games-head">Built in the same two days</h2>
-    <p class="games-sub">
-      Three browser games, each written from an empty folder in under two days and playable right
-      now — no install, no account, no network call once the page has loaded. Two of them were
-      entered into open competitions and judged against thousands of entries by a panel of readers
-      that never saw a name.
-    </p>
-
-    <div class="games-row">
-
-      <article class="gcard">
-        <div class="gcard-shot">
-          <img src="assets/shots/game-neon-breach.jpg" loading="lazy" width="1280" height="800"
-               alt="Neon Breach mid-fight: the three-phase Architect boss open in the centre of the arena, threat ledger down the left, payout multipliers along the bottom.">
+  <!-- the letter, with the three parts of the work beside it -->
+  <section class="section wrap" id="about" aria-labelledby="h-about">
+    <h2 id="h-about" class="rise about-head">What I do</h2>
+    <div class="about-grid">
+      <div>
+        <p class="rise">I write the backend that decides something and then has to defend the decision: which transactions to hold, which accounts to look at, which alert is worth waking someone for.</p>
+        <p class="rise">Before the gaming platform I worked on backend systems in banking and fintech, which is where the habit of treating money data as something that has to reconcile came from.</p>
+        <p class="rise">I am comfortable owning a service end to end: schema, job, tests, dashboards and the alert that pages someone at three in the morning.</p>
+      </div>
+      <div class="three rise">
+        <div>
+          <h3>Rules</h3>
+          <p>Written so each one states what it read and what it concluded, rather than contributing an opaque number to a score.</p>
         </div>
-        <div class="gcard-body">
-          <p class="gcard-meta">Arcade · twin-stick</p>
-          <h3 class="gcard-title"><a href="neon-breach/">Neon Breach</a></h3>
-          <p class="gcard-note">
-            One rule: every metre closer multiplies the payout, and one hit erases it. Ten waves,
-            seven hostile kinds that each want a different answer, twelve refits, a three-phase boss.
-          </p>
-          <p class="gcard-foot">
-            <a class="gcard-play" href="neon-breach/">Play &#8594;</a>
-            <span class="gcard-rank">82nd of 1,121 ranked</span>
-          </p>
+        <div>
+          <h3>Statistics</h3>
+          <p>A rule that fires on a handful of records has told you nothing yet. A confidence interval is the difference between a finding and a coincidence.</p>
         </div>
-      </article>
-
-      <article class="gcard">
-        <div class="gcard-shot">
-          <img src="assets/shots/game-tilth.jpg" loading="lazy" width="1280" height="800"
-               alt="Tilth: six garden beds each growing a different crop at a different stage, with a season calendar, a seed pouch and the soil memory each bed carries.">
+        <div>
+          <h3>Monitoring</h3>
+          <p>A detection system that silently stops detecting is worse than none at all, so the job reports on itself.</p>
         </div>
-        <div class="gcard-body">
-          <p class="gcard-meta">Strategy · management</p>
-          <h3 class="gcard-title"><a href="tilth/">Tilth</a></h3>
-          <p class="gcard-note">
-            Every bed remembers its last crop. Repeat the family and the soil tires and the yield
-            collapses. Twelve crops in four families, five threats with five counters, four seasons,
-            twenty-eight days.
-          </p>
-          <p class="gcard-foot">
-            <a class="gcard-play" href="tilth/">Play &#8594;</a>
-            <span class="gcard-rank">183rd of 961 ranked</span>
-          </p>
-        </div>
-      </article>
-
-      <article class="gcard">
-        <div class="gcard-shot">
-          <img src="assets/shots/game-meridian.jpg" loading="lazy" width="1280" height="800"
-               alt="Meridian: the rover down on Hal Crest digging a signal out of the ash, with the air and the commission counting down along the top.">
-        </div>
-        <div class="gcard-body">
-          <p class="gcard-meta">Exploration · survey</p>
-          <h3 class="gcard-title"><a href="meridian/">Meridian</a></h3>
-          <p class="gcard-note">
-            The deeper the finding, the more it pays — and only a chart brought home pays at all.
-            Sail the cutter out along six arcs, spend air to go further, and decide when the way back
-            is worth more than the next world.
-          </p>
-          <p class="gcard-foot">
-            <a class="gcard-play" href="meridian/">Play &#8594;</a>
-            <span class="gcard-rank">57 worlds, 160 findings</span>
-          </p>
-        </div>
-      </article>
-
+      </div>
     </div>
   </section>
 
-  <!-- how it works: the moments of a job -->
-  <section class="moments" id="how" aria-labelledby="h-how">
-    <h2 id="h-how" class="moments-head">How a job runs</h2>
-    <div class="moments-row" id="mrow">
-      <div class="moment"><p class="moment-cap">You send the brief</p><p class="moment-body">A paragraph is enough. What it should do, where it runs, what it talks to.</p><div class="moment-space" style="height:92px"></div><img class="moment-figure" src="assets/shots/frag-chat.png" width="560" height="700" loading="lazy" alt="The bot's chat, answering a command with a live bitcoin price."></div>
-      <div class="moment"><p class="moment-cap">I quote, once</p><p class="moment-body">One fixed number between $150 and $300, and what it includes. No hourly creep.</p><div class="moment-space" style="height:124px"></div><img class="moment-figure" src="assets/shots/frag-value.png" width="560" height="700" loading="lazy" alt="The dashboard's portfolio value card reading a real Ethereum wallet."></div>
-      <div class="moment"><p class="moment-cap">Half upfront</p><p class="moment-body">Straight to a wallet, ETH or SOL. No platform, no escrow fee, no account to open.</p><div class="moment-space" style="height:80px"></div><img class="moment-figure" src="assets/shots/frag-prices.png" width="560" height="700" loading="lazy" alt="The bot's live price table across eight pairs."></div>
-      <div class="moment"><p class="moment-cap">Two days of building</p><p class="moment-body">You get a working link the first evening, not a status report on the last day.</p><div class="moment-space" style="height:136px"></div><img class="moment-figure" src="assets/shots/frag-term.png" width="560" height="700" loading="lazy" alt="A terminal running the scraper across three catalogue pages."></div>
-      <div class="moment"><p class="moment-cap">You run it yourself</p><p class="moment-body">Source, README and the deploy steps. It is yours; nothing phones home to me.</p><div class="moment-space" style="height:68px"></div><img class="moment-figure" src="assets/shots/frag-rows.png" width="560" height="700" loading="lazy" alt="The scraper's results table listing the rows it collected."></div>
-      <div class="moment"><p class="moment-cap">The rest on delivery</p><p class="moment-body">Paid when it works. Small fixes in the week after are part of the price.</p><div class="moment-space" style="height:108px"></div><img class="moment-figure" src="assets/shots/frag-hold.png" width="560" height="700" loading="lazy" alt="The dashboard's holdings table with amounts and values."></div>
+  <!-- the tail: the small offer and the contact, one screen -->
+  <section class="tail wrap" id="contact" aria-labelledby="h-contact">
+    <div class="tail-grid">
+      <div id="jobs">
+        <h2 id="h-jobs" class="rise">Small fixed-scope jobs</h2>
+        <p class="rise">Bots, dashboards and scrapers, from $150. One fixed number for a written scope, half upfront, the source and the deploy steps yours at the end. The four projects above are the shape of it.</p>
+        <p class="rise"><a class="link" href="mailto:hadivarp@gmail.com?subject=Small%20fixed-scope%20job&amp;body=What%20it%20should%20do%3A%0AWhere%20it%20runs%3A%0AWhat%20it%20talks%20to%3A">Send a brief</a></p>
+      </div>
+      <div>
+        <h2 id="h-contact" class="rise">Contact</h2>
+        <p class="lede rise">Tell me what the system has to decide, and what happens when it gets it wrong.</p>
+        <p class="hero-do rise">
+          <a class="btn" href="mailto:hadivarp@gmail.com">hadivarp@gmail.com</a>
+          <a class="link" href="https://t.me/hadivarp">Telegram</a>
+        </p>
+        <p class="note rise">Also on <a class="link" href="https://github.com/hadivarp">GitHub</a>. I work in English, remotely.</p>
+      </div>
     </div>
   </section>
 
-  <!-- the price, very large -->
-  <section class="pricing" id="pricing" aria-labelledby="h-price">
-    <div class="pricing-left">
-      <h2 id="h-price">One price, agreed first</h2>
-      <p>Most jobs land at $200. A bot that watches one thing is nearer $150; a dashboard reading several chains is nearer $300. You hear the number before anything starts, and it does not move.</p>
-    </div>
-    <div class="pricing-right">
-      <p class="figure"><span class="figure-cur">$</span><span class="figure-num">150</span><span class="figure-per">to 300</span></p>
-      <ul class="includes">
-        <li>Delivered in 48 hours</li>
-        <li>Source and README, yours to keep</li>
-        <li>A week of small fixes included</li>
-        <li>Half upfront, half when it works</li>
-      </ul>
-      <a class="action action--block" href="#contact">Start a job</a>
-    </div>
-  </section>
-
-  <!-- contact: one prompt, one way through -->
-  <section class="contact" id="contact" aria-labelledby="h-contact">
-    <h2 id="h-contact" class="contact-head">Start a job</h2>
-    <p class="contact-prompt">
-      <span class="contact-prompt-dim">Tell me what it should do.</span>
-      <span class="contact-prompt-ink">You get a number back the same day.</span>
-    </p>
-    <a class="contact-link" href="https://t.me/hadivarp" id="tg">
-      <span class="contact-handle">t.me/hadivarp</span>
-      <span class="contact-go" aria-hidden="true">&#8594;</span>
-    </a>
-    <p class="contact-note">Telegram is quickest. Say what it should do, what it reads from, and when you need it.</p>
-    <div class="contact-rows">
-      <div><span class="crl">Code</span><span class="crv"><a href="https://github.com/hadivarp">github.com/hadivarp</a></span></div>
-      <div><span class="crl">Paid in</span><span class="crv">ETH · SOL · BTC</span></div>
-      <div><span class="crl">Working hours</span><span class="crv">UTC+3:30, replies within a few hours</span></div>
-    </div>
-  </section>
-
-  <footer class="pagefoot">
-    <span>Hadi builds crypto tools</span>
-    <span class="pagefoot-links">
-      <a href="https://hadivarp.github.io/onchain-portfolio-dashboard/">Dashboard</a>
-      <a href="https://hadivarp.github.io/crypto-price-alert-bot/">Bot</a>
-      <a href="https://hadivarp.github.io/scrape-to-sheets/">Scraper</a>
-      <a href="neon-breach/">Neon Breach</a>
-      <a href="tilth/">Tilth</a>
-      <a href="meridian/">Meridian</a>
-    </span>
-    <span>2026</span>
-  </footer>
 </main>
 
-<script src="assets/page.js"></script>
+<footer class="close wrap">
+  <p class="close-name">Hadi</p>
+  <div class="close-row">
+    <p class="note">Backend and fraud detection engineer. Python, Node.js and TypeScript, PostgreSQL, ClickHouse. Working in English, remotely.</p>
+    <p class="note close-links">
+      <a class="link" href="mailto:hadivarp@gmail.com">hadivarp@gmail.com</a>
+      <a class="link" href="https://t.me/hadivarp">Telegram</a>
+      <a class="link" href="https://github.com/hadivarp">GitHub</a>
+    </p>
+  </div>
+  <p class="note close-fine">Every screenshot on this page is of the project it sits beside.</p>
+</footer>
+
+<script src="assets/home.js" defer></script>
 </body>
 </html>

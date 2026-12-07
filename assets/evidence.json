@@ -1,0 +1,145 @@
+{
+ "pool": "sol (rip jetta)",
+ "score": 54,
+ "verdict": "risky",
+ "coverage": 0.78,
+ "rules": [
+  {
+   "id": "mint_authority_live",
+   "fired": false,
+   "points": 0,
+   "test": "mintAuthority === null",
+   "why": "Mint authority is revoked, so supply cannot be increased.",
+   "evidence": [
+    {
+     "field": "result.value.data.parsed.info.mintAuthority",
+     "value": null,
+     "source": "solana-rpc:getAccountInfo"
+    }
+   ]
+  },
+  {
+   "id": "freeze_authority_live",
+   "fired": false,
+   "points": 0,
+   "test": "freezeAuthority === null",
+   "why": "Freeze authority is revoked, so holder accounts cannot be frozen.",
+   "evidence": [
+    {
+     "field": "result.value.data.parsed.info.freezeAuthority",
+     "value": null,
+     "source": "solana-rpc:getAccountInfo"
+    }
+   ]
+  },
+  {
+   "id": "risky_token_extension",
+   "fired": false,
+   "points": 0,
+   "test": "extensions present but none risky: metadataPointer, tokenMetadata",
+   "why": "Mint carries extensions present but none risky: metadataPointer, tokenMetadata.",
+   "evidence": [
+    {
+     "field": "result.value.data.parsed.info.extensions[].extension",
+     "value": [
+      "metadataPointer",
+      "tokenMetadata"
+     ],
+     "source": "solana-rpc:getAccountInfo"
+    }
+   ]
+  },
+  {
+   "id": "thin_liquidity",
+   "fired": true,
+   "points": 15,
+   "test": "liquidity 64.23188843474902 < 5000",
+   "why": "Pool holds only $64.232 of reserve, below the $5,000 floor, so exiting a position will move the price sharply.",
+   "evidence": [
+    {
+     "field": "liquidity",
+     "value": 64.23188843474902,
+     "source": "jupiter:/tokens/v2/search"
+    }
+   ]
+  },
+  {
+   "id": "holder_concentration",
+   "fired": false,
+   "points": 0,
+   "test": "holder distribution not available from this data source",
+   "why": "Not evaluated: holder distribution not available from this data source.",
+   "evidence": []
+  },
+  {
+   "id": "few_holders",
+   "fired": true,
+   "points": 9,
+   "test": "holderCount 3 < 25",
+   "why": "Token has only 3 holders, below the 25 floor, so supply sits with a handful of wallets.",
+   "evidence": [
+    {
+     "field": "holderCount",
+     "value": 3,
+     "source": "jupiter:/tokens/v2/search"
+    }
+   ]
+  },
+  {
+   "id": "dev_holdings",
+   "fired": false,
+   "points": 0,
+   "test": "deployer balance not available from this data source",
+   "why": "Not evaluated: deployer balance not available from this data source.",
+   "evidence": []
+  },
+  {
+   "id": "serial_deployer",
+   "fired": true,
+   "points": 15,
+   "test": "audit.devMints 472 >= 10",
+   "why": "Deployer 2LoGbtzpSc1qcehndnTk21wJkPyaEz35hWPGmZPjevJT has launched 472 tokens before this one.",
+   "evidence": [
+    {
+     "field": "audit.devMints",
+     "value": 472,
+     "source": "jupiter:/tokens/v2/search"
+    },
+    {
+     "field": "dev",
+     "value": "2LoGbtzpSc1qcehndnTk21wJkPyaEz35hWPGmZPjevJT",
+     "source": "jupiter:/tokens/v2/search"
+    }
+   ]
+  },
+  {
+   "id": "abnormal_early_trades",
+   "fired": true,
+   "points": 15,
+   "test": "98 trades across 23 wallet slots (4.3 per wallet, limit 3); first-hour volume $361.923 is 5.6x the $64.232 reserve (limit 2x)",
+   "why": "Early trading looks inorganic: 98 trades across 23 wallet slots (4.3 per wallet, limit 3); first-hour volume $361.923 is 5.6x the $64.232 reserve (limit 2x).",
+   "evidence": [
+    {
+     "field": "stats1h",
+     "value": {
+      "buys": 46,
+      "sells": 52,
+      "buyers": 23,
+      "sellers": 0
+     },
+     "source": "jupiter:/tokens/v2/search"
+    },
+    {
+     "field": "stats1h.buyVolume+sellVolume",
+     "value": 361.92271942810237,
+     "source": "jupiter:/tokens/v2/search"
+    },
+    {
+     "field": "liquidity",
+     "value": 64.23188843474902,
+     "source": "jupiter:/tokens/v2/search"
+    }
+   ]
+  }
+ ]
+}

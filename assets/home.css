@@ -1,0 +1,171 @@
+/* The home page. Geometry only; every colour, size and component comes from
+   system.css so this page and the demo pages cannot drift apart. */
+
+/* ---------- the first screen: composed emptiness, the column low ---------- */
+
+.hero { padding-block: clamp(56px, 8vh, 96px) clamp(48px, 6vw, 72px); }
+.hero-grid { display: grid; gap: clamp(48px, 7vw, 92px); }
+/* the headline is allowed to run wider than the column, as the direction asks,
+   but never past two lines */
+.hero h1 { max-width: 22ch; margin-bottom: 28px; }
+.hero .lede { margin-bottom: 24px; }
+.hero-text { width: min(100%, 680px); }
+.facts-head { font-size: var(--step-lead); margin-bottom: 16px; }
+
+@media (min-width: 1080px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 380px);
+    align-items: start;
+  }
+  .hero-facts { padding-top: 8px; }
+}
+.hero-do {
+  display: flex; flex-wrap: wrap; align-items: center;
+  gap: 14px 24px; margin-top: 34px; margin-bottom: 18px;
+}
+
+/* ---------- the figures table ---------- */
+
+.facts { margin-top: 10px; }
+.facts caption { text-align: left; padding-bottom: 14px; }
+.facts th { color: var(--ink); font-size: var(--step-small); padding-right: 18px; line-height: 1.35; }
+.facts td { color: var(--ink); white-space: nowrap; font-size: var(--step-small); }
+
+/* ---------- the lead project: text in the column, picture beside it ---------- */
+
+.lead-work { margin-top: clamp(44px, 6vw, 72px); }
+.lead-work-text { width: min(100%, var(--col)); }
+.lead-work-text h3 { margin-bottom: 14px; }
+.lead-work-shot { margin-top: 36px; }
+.lead-work-shot img { width: 100%; }
+
+@media (min-width: 1080px) {
+  .lead-work {
+    display: grid;
+    grid-template-columns: var(--col) minmax(0, 1fr);
+    gap: 0 clamp(32px, 4vw, 64px);
+    align-items: start;
+  }
+  .lead-work-shot { margin-top: 6px; }
+}
+
+.work-meta { font-size: var(--step-small); color: var(--muted); margin-bottom: 10px; }
+.work-meta strong { color: var(--ink); font-weight: 500; }
+.work-links { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 18px; }
+
+/* ---------- the live thing ---------- */
+
+.evidence {
+  width: 100%;
+  max-width: 840px;
+  margin-top: clamp(48px, 6vw, 80px);
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: clamp(22px, 3vw, 34px);
+}
+.evidence h3 { margin-bottom: 10px; }
+.ev-head {
+  display: flex; min-width: 0; flex-wrap: wrap; align-items: baseline; gap: 8px 16px;
+  margin: 22px 0 16px;
+}
+.ev-name { font-size: var(--step-lead); overflow-wrap: anywhere; min-width: 0; }
+.ev-score { font-size: var(--step-small); color: var(--muted); }
+.ev-grid { display: grid; gap: 18px; }
+@media (min-width: 820px) { .ev-grid { grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 28px; } }
+
+.ev-rules { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.ev-rules button {
+  width: 100%; text-align: left; font: inherit; font-size: var(--step-small);
+  background: transparent; border: 0; border-radius: var(--radius);
+  padding: 11px 13px; cursor: pointer; color: var(--muted);
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+  transition: background 160ms ease, color 160ms ease;
+}
+.ev-rules button:hover { background: var(--sink); color: var(--ink); }
+.ev-rules button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.ev-rules button[aria-pressed="true"] .ev-pts { color: var(--bg); }
+.ev-pts { font-variant-numeric: tabular-nums; flex: none; }
+
+.ev-detail { min-height: 190px; }
+.ev-detail h4 { margin: 0 0 8px; font-size: var(--step-body); font-weight: 500; }
+.ev-detail p { margin-bottom: 14px; font-size: var(--step-small); }
+.ev-field {
+  display: block; padding: 11px 13px; margin-bottom: 8px;
+  background: var(--sink); border-radius: var(--radius);
+  font-family: var(--mono); font-size: 13px; line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.ev-field .k { color: var(--muted); }
+.ev-source { font-size: var(--step-small); color: var(--muted); }
+
+/* ---------- the ledger: rows, not a card grid ---------- */
+
+.ledger-head { margin-top: clamp(72px, 9vw, 120px); margin-bottom: 8px; }
+.ledger { list-style: none; margin: 0; padding: 0; }
+.ledger-row { padding-block: clamp(34px, 4.5vw, 54px); }
+/* no rule between rows: the middle row takes a step in tone instead, which
+   also stops three rows reading as one repeated card */
+.ledger-row:nth-child(2) {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding-inline: clamp(18px, 2.5vw, 34px);
+  margin-block: clamp(18px, 2.5vw, 30px);
+}
+.ledger-text h4 { margin: 0 0 12px; font-size: var(--step-lead); font-weight: 400; letter-spacing: -0.02em; }
+.ledger-shot { margin-top: 24px; }
+.ledger-shot img, .ledger-shot video { width: 100%; }
+
+@media (min-width: 1080px) {
+  .ledger-row { display: grid; grid-template-columns: var(--col) minmax(0, 1fr); gap: 0 clamp(32px, 4vw, 64px); align-items: start; }
+  .ledger-text { margin-left: min(12vw, 150px); }
+  .ledger-shot { margin-top: 4px; }
+  /* the second row turns over, so three rows are not one repeated card */
+  .ledger-row:nth-child(2) { grid-template-columns: minmax(0, 1fr) var(--col); align-items: center; }
+  .ledger-row:nth-child(2) .ledger-text { order: 2; margin-left: 0; }
+  .ledger-row:nth-child(2) .ledger-shot { order: 1; }
+}
+
+/* ---------- what I do: the letter, and the three things beside it ---------- */
+
+.about-grid { display: grid; gap: clamp(40px, 5vw, 72px); }
+@media (min-width: 1080px) {
+  .about-grid { grid-template-columns: minmax(0, 620px) minmax(280px, 380px); align-items: start; }
+  .about-grid > :first-child { margin-left: min(12vw, 150px); }
+}
+.three { display: grid; gap: 22px; margin: 0; }
+.three h3 { font-size: var(--step-body); font-weight: 500; margin-bottom: 4px; }
+.three p { font-size: var(--step-small); color: var(--muted); margin: 0; max-width: 42ch; }
+
+/* ---------- the tail: the offer and the contact share a screen ---------- */
+
+.tail { padding-block: clamp(64px, 8vw, 96px); }
+.tail-grid { display: grid; gap: clamp(44px, 6vw, 80px); }
+@media (min-width: 1080px) {
+  .tail-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+  .tail-grid > :first-child { margin-left: min(12vw, 150px); }
+}
+.tail h2 { margin-bottom: 18px; }
+
+/* ---------- the close ---------- */
+
+.close { padding-top: clamp(36px, 4.5vw, 56px); padding-bottom: 40px; }
+.close-row { display: grid; gap: 14px 48px; margin-top: 18px; }
+@media (min-width: 820px) { .close-row { grid-template-columns: minmax(0, 1fr) auto; align-items: start; } }
+.close-links { display: flex; flex-wrap: wrap; gap: 18px; }
+.close-fine { margin-top: 20px; }
+/* the name returns at the width of the page, as the close */
+.close-name {
+  margin-bottom: 4px;
+  font-size: clamp(3.5rem, 13vw, 11rem);
+  line-height: 0.86;
+  letter-spacing: -0.04em;
+}
+.close .note { max-width: 62ch; }
+
+/* the panel must not push the page sideways on a tablet */
+.evidence, .ev-grid, .ev-rules, .ev-detail { min-width: 0; }
+.ev-rules button { min-width: 0; }
+.ev-rules button > span:first-child { overflow-wrap: anywhere; }
+
+.about-head { margin-bottom: 30px; }
+@media (min-width: 1080px) { .about-head { margin-left: min(12vw, 150px); } }
