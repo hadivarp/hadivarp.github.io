@@ -74,6 +74,15 @@
         <p>A risk engine for newly created Solana liquidity pools. Nine rules screen every new pool and it posts a short brief explaining each flag.</p>
         <p><strong>What it proves.</strong> Every finding carries the exact field and value that produced it, so a score can be traced back to the response it came from. A rule whose input is missing reports itself as not evaluated, never as a pass, so a dead data source cannot read as a clean result.</p>
         <p>Each pool is then re-checked at one, six and twenty-four hours and labelled against what actually happened to it, so the rules are measured against real rug pulls rather than against how often they fire.</p>
+        <p><strong>What the measurement found.</strong> 22,376 pools have now been carried to a twenty-four hour outcome, each one graded on the first assessment it ever received rather than a later one, so no rule is scored against an outcome it had already seen. Ranked by lift — the hit rate among pools a rule fired on, over the base rate, where 1.0 means firing told you nothing — the three rules that fired most often, on 72 to 93% of pools, came back at 0.97, 0.97 and 0.93. At or below chance. They had been carrying 40 of the 100 available points. They now carry 8, and every weight is set from measured lift instead of from intuition.</p>
+        <table class="facts">
+          <caption class="note">What those 22,376 pools did, measured 12 December 2026</caption>
+          <tbody>
+            <tr><th scope="row">Rugged</th><td class="n">21.1%</td></tr>
+            <tr><th scope="row">Stopped being quoted at all</th><td class="n">16.6%</td></tr>
+            <tr><th scope="row">Still trading at twenty-four hours</th><td class="n">62.3%</td></tr>
+          </tbody>
+        </table>
         <p class="work-meta">TypeScript · Node · PostgreSQL · Solana RPC · Telegram</p>
         <p class="work-links"><a class="link" href="pool-scout/live/">Live view</a> · <a class="link" href="https://github.com/hadivarp/pool-scout">Source on GitHub</a></p>
       </div>
