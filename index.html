@@ -65,8 +65,73 @@
   <section class="section wrap" id="work" aria-labelledby="h-work">
     <div class="col col--set">
       <h2 id="h-work" class="rise">Work you can open</h2>
-      <p class="rise">Five things running right now. The first is the one that carries the method.</p>
+      <p class="rise">Five things running right now, newest first. The first two carry the method.</p>
     </div>
+
+
+    <article class="lead-work rise" aria-labelledby="h-ls">
+      <div class="lead-work-text col--set">
+        <h3 id="h-ls">Lending Pool Stress Warnings</h3>
+        <p>Four years of daily supply and borrow figures for 189 lending pools, used to ask one question: when a pool is heading for the state where depositors cannot withdraw, how often can you see it coming three days out?</p>
+        <p class="work-meta"><strong>Proves:</strong> the method was frozen and the decision rule written down before the 2026 data was opened, once. A fitted model tied a one-line threshold, and the backtest-to-holdout drop turned out too wide to call proven — both published rather than tuned away.</p>
+        <p class="work-meta">Python standard library · DefiLlama · Aave API · no keys, no accounts</p>
+        <p class="work-links"><a class="link" href="https://hadivarp.github.io/lending-stress/">Read the results</a> <a class="link" href="https://github.com/hadivarp/lending-stress">Method and source</a></p>
+      </div>
+      <figure class="lead-work-shot">
+        <svg viewBox="0 0 720 440" role="img" width="720" height="440"
+             aria-label="Share of lending-pool stress events flagged three days ahead. Backtest 2022 to 2025: 80.0 percent, 95% interval 54.8 to 93.0. Holdout 2026: 54.2 percent, interval 35.1 to 72.1. The two intervals overlap between 54.8 and 72.1 percent.">
+          <style>
+            .lsw text { font-family: var(--mono); }
+            .lsw .bg { fill: var(--surface); }
+            .lsw .band { fill: var(--raised); }
+            .lsw .ttl { fill: var(--ink); font-size: 19px; }
+            .lsw .sub { fill: var(--muted); font-size: 13px; }
+            .lsw .lab { fill: var(--ink); font-size: 13px; }
+            .lsw .lab2 { fill: var(--muted); font-size: 12px; }
+            .lsw .val { fill: var(--ink); font-size: 15px; text-anchor: middle; }
+            .lsw .tick { fill: var(--faint); font-size: 12px; text-anchor: middle; }
+            .lsw .foot { fill: var(--muted); font-size: 12.5px; }
+            .lsw .ci { stroke: var(--muted); stroke-width: 2; }
+            .lsw .dot { fill: var(--accent); }
+            .lsw .axis { stroke: var(--control); stroke-width: 1; }
+          </style>
+          <g class="lsw">
+            <rect class="bg" x="0" y="0" width="720" height="440" rx="4"/>
+            <text class="ttl" x="40" y="52">Same rule, two periods</text>
+            <text class="sub" x="40" y="76">share of stress events flagged 3 days ahead, with 95% intervals</text>
+
+            <rect class="band" x="454" y="110" width="86.5" height="200"/>
+            <text class="tick" x="497" y="128">overlap</text>
+
+            <text class="lab" x="40" y="170">BACKTEST</text>
+            <text class="lab2" x="40" y="188">2022&#8211;2025</text>
+            <line class="ci" x1="454" y1="175" x2="645" y2="175"/>
+            <line class="ci" x1="454" y1="167" x2="454" y2="183"/>
+            <line class="ci" x1="645" y1="167" x2="645" y2="183"/>
+            <circle class="dot" cx="580" cy="175" r="7"/>
+            <text class="val" x="580" y="155">80.0%</text>
+
+            <text class="lab" x="40" y="260">HOLDOUT</text>
+            <text class="lab2" x="40" y="278">2026</text>
+            <line class="ci" x1="355.5" y1="265" x2="540.5" y2="265"/>
+            <line class="ci" x1="355.5" y1="257" x2="355.5" y2="273"/>
+            <line class="ci" x1="540.5" y1="257" x2="540.5" y2="273"/>
+            <circle class="dot" cx="451" cy="265" r="7"/>
+            <text class="val" x="451" y="245">54.2%</text>
+
+            <line class="axis" x1="180" y1="330" x2="680" y2="330"/>
+            <text class="tick" x="180" y="352">0%</text>
+            <text class="tick" x="305" y="352">25%</text>
+            <text class="tick" x="430" y="352">50%</text>
+            <text class="tick" x="555" y="352">75%</text>
+            <text class="tick" x="680" y="352">100%</text>
+
+            <text class="foot" x="40" y="400">15 events, then 24. The intervals overlap, so the drop is the</text>
+            <text class="foot" x="40" y="418">best estimate available &#8212; not a proven one.</text>
+          </g>
+        </svg>
+      </figure>
+    </article>
 
     <article class="lead-work rise" aria-labelledby="h-ps">
       <div class="lead-work-text col--set">
@@ -108,52 +173,10 @@
       <noscript><p class="note">Every rule and its evidence is listed in the brief above.</p></noscript>
     </div>
 
-    <h3 class="ledger-head col--set rise">Five smaller ones, all live</h3>
+
+    <h3 class="ledger-head col--set rise">Four smaller ones, all live</h3>
     <ol class="ledger" role="list">
 
-      <li class="ledger-row rise">
-        <div class="ledger-text">
-          <h4>Ledger Window</h4>
-          <p>Paste an Ethereum or Solana address and read its balances, holdings and recent activity straight from public RPCs.</p>
-          <p class="work-meta"><strong>Proves:</strong> live chain data in the browser with no keys, no accounts and no server of mine in the path.</p>
-          <p class="work-meta">JavaScript · Blockscout · Solana RPC · CoinGecko</p>
-          <p class="work-links"><a class="link" href="onchain-portfolio-dashboard/">Open it</a> <a class="link" href="https://github.com/hadivarp/onchain-portfolio-dashboard">Source</a></p>
-        </div>
-        <figure class="ledger-shot">
-          <img src="assets/shots/dashboard.png" width="1440" height="900" loading="lazy"
-               alt="Ledger Window reading a real Ethereum wallet: portfolio value, what it is made of, holdings and recent activity.">
-        </figure>
-      </li>
-
-      <li class="ledger-row rise">
-        <div class="ledger-text">
-          <h4>Price Alert Bot</h4>
-          <p>A Telegram bot that watches eight pairs and messages you the moment one crosses a line you set.</p>
-          <p class="work-meta"><strong>Proves:</strong> a monitoring loop that fires on the crossing rather than the level, so a price sitting above your threshold does not alert you every minute.</p>
-          <p class="work-meta">Node.js · Telegram Bot API · CoinGecko · no dependencies</p>
-          <p class="work-links"><a class="link" href="crypto-price-alert-bot/">Open it</a> <a class="link" href="https://github.com/hadivarp/crypto-price-alert-bot">Source</a></p>
-        </div>
-        <figure class="ledger-shot">
-          <img src="assets/shots/bot.png" width="1440" height="900" loading="lazy"
-               alt="The Price Alert Bot demo: a command typed into a chat, the bot confirming what it will watch, and a live price table beside it.">
-        </figure>
-      </li>
-
-      <li class="ledger-row rise">
-        <div class="ledger-text">
-          <h4>Scrape to Sheets</h4>
-          <p>A config file describes the page; the scraper writes CSV or appends to a Google Sheet.</p>
-          <p class="work-meta"><strong>Proves:</strong> extraction driven by configuration rather than by code per site, on the Python standard library alone.</p>
-          <p class="work-meta">Python standard library · CSV · Google Sheets</p>
-          <p class="work-links"><a class="link" href="scrape-to-sheets/">Open it</a> <a class="link" href="https://github.com/hadivarp/scrape-to-sheets">Source</a></p>
-        </div>
-        <figure class="ledger-shot">
-          <video src="assets/shots/scraper-run.mp4" poster="assets/shots/scraper-run-poster.png"
-                 width="920" height="300" muted loop autoplay playsinline
-                 aria-label="A terminal running the scraper across three catalogue pages and writing sixty rows to CSV."></video>
-          <figcaption>The scraper recorded as it ran. Sixty rows from three pages, nothing installed.</figcaption>
-        </figure>
-      </li>
 
       <li class="ledger-row rise">
         <div class="ledger-text">
@@ -169,67 +192,50 @@
         </figure>
       </li>
 
+
       <li class="ledger-row rise">
         <div class="ledger-text">
-          <h4>Lending Pool Stress Warnings</h4>
-          <p>Four years of daily supply and borrow figures for 189 lending pools, used to ask one question: when a pool is heading for the state where depositors cannot withdraw, how often can you see it coming three days out?</p>
-          <p class="work-meta"><strong>Proves:</strong> the method was frozen and the decision rule written down before the 2026 data was opened, once. A fitted model tied a one-line threshold, and the backtest-to-holdout drop turned out too wide to call proven — both published rather than tuned away.</p>
-          <p class="work-meta">Python standard library · DefiLlama · Aave API · no keys, no accounts</p>
-          <p class="work-links"><a class="link" href="https://hadivarp.github.io/lending-stress/">Read the results</a> <a class="link" href="https://github.com/hadivarp/lending-stress">Method and source</a></p>
+          <h4>Ledger Window</h4>
+          <p>Paste an Ethereum or Solana address and read its balances, holdings and recent activity straight from public RPCs.</p>
+          <p class="work-meta"><strong>Proves:</strong> live chain data in the browser with no keys, no accounts and no server of mine in the path.</p>
+          <p class="work-meta">JavaScript · Blockscout · Solana RPC · CoinGecko</p>
+          <p class="work-links"><a class="link" href="onchain-portfolio-dashboard/">Open it</a> <a class="link" href="https://github.com/hadivarp/onchain-portfolio-dashboard">Source</a></p>
         </div>
         <figure class="ledger-shot">
-          <svg viewBox="0 0 720 440" role="img" width="720" height="440"
-               aria-label="Share of lending-pool stress events flagged three days ahead. Backtest 2022 to 2025: 80.0 percent, 95% interval 54.8 to 93.0. Holdout 2026: 54.2 percent, interval 35.1 to 72.1. The two intervals overlap between 54.8 and 72.1 percent.">
-            <style>
-              .lsw text { font-family: var(--mono); }
-              .lsw .bg { fill: var(--surface); }
-              .lsw .band { fill: var(--raised); }
-              .lsw .ttl { fill: var(--ink); font-size: 19px; }
-              .lsw .sub { fill: var(--muted); font-size: 13px; }
-              .lsw .lab { fill: var(--ink); font-size: 13px; }
-              .lsw .lab2 { fill: var(--muted); font-size: 12px; }
-              .lsw .val { fill: var(--ink); font-size: 15px; text-anchor: middle; }
-              .lsw .tick { fill: var(--faint); font-size: 12px; text-anchor: middle; }
-              .lsw .foot { fill: var(--muted); font-size: 12.5px; }
-              .lsw .ci { stroke: var(--muted); stroke-width: 2; }
-              .lsw .dot { fill: var(--accent); }
-              .lsw .axis { stroke: var(--control); stroke-width: 1; }
-            </style>
-            <g class="lsw">
-              <rect class="bg" x="0" y="0" width="720" height="440" rx="4"/>
-              <text class="ttl" x="40" y="52">Same rule, two periods</text>
-              <text class="sub" x="40" y="76">share of stress events flagged 3 days ahead, with 95% intervals</text>
+          <img src="assets/shots/dashboard.png" width="1440" height="900" loading="lazy"
+               alt="Ledger Window reading a real Ethereum wallet: portfolio value, what it is made of, holdings and recent activity.">
+        </figure>
+      </li>
 
-              <rect class="band" x="454" y="110" width="86.5" height="200"/>
-              <text class="tick" x="497" y="128">overlap</text>
 
-              <text class="lab" x="40" y="170">BACKTEST</text>
-              <text class="lab2" x="40" y="188">2022&#8211;2025</text>
-              <line class="ci" x1="454" y1="175" x2="645" y2="175"/>
-              <line class="ci" x1="454" y1="167" x2="454" y2="183"/>
-              <line class="ci" x1="645" y1="167" x2="645" y2="183"/>
-              <circle class="dot" cx="580" cy="175" r="7"/>
-              <text class="val" x="580" y="155">80.0%</text>
+      <li class="ledger-row rise">
+        <div class="ledger-text">
+          <h4>Price Alert Bot</h4>
+          <p>A Telegram bot that watches eight pairs and messages you the moment one crosses a line you set.</p>
+          <p class="work-meta"><strong>Proves:</strong> a monitoring loop that fires on the crossing rather than the level, so a price sitting above your threshold does not alert you every minute.</p>
+          <p class="work-meta">Node.js · Telegram Bot API · CoinGecko · no dependencies</p>
+          <p class="work-links"><a class="link" href="crypto-price-alert-bot/">Open it</a> <a class="link" href="https://github.com/hadivarp/crypto-price-alert-bot">Source</a></p>
+        </div>
+        <figure class="ledger-shot">
+          <img src="assets/shots/bot.png" width="1440" height="900" loading="lazy"
+               alt="The Price Alert Bot demo: a command typed into a chat, the bot confirming what it will watch, and a live price table beside it.">
+        </figure>
+      </li>
 
-              <text class="lab" x="40" y="260">HOLDOUT</text>
-              <text class="lab2" x="40" y="278">2026</text>
-              <line class="ci" x1="355.5" y1="265" x2="540.5" y2="265"/>
-              <line class="ci" x1="355.5" y1="257" x2="355.5" y2="273"/>
-              <line class="ci" x1="540.5" y1="257" x2="540.5" y2="273"/>
-              <circle class="dot" cx="451" cy="265" r="7"/>
-              <text class="val" x="451" y="245">54.2%</text>
 
-              <line class="axis" x1="180" y1="330" x2="680" y2="330"/>
-              <text class="tick" x="180" y="352">0%</text>
-              <text class="tick" x="305" y="352">25%</text>
-              <text class="tick" x="430" y="352">50%</text>
-              <text class="tick" x="555" y="352">75%</text>
-              <text class="tick" x="680" y="352">100%</text>
-
-              <text class="foot" x="40" y="400">15 events, then 24. The intervals overlap, so the drop is the</text>
-              <text class="foot" x="40" y="418">best estimate available &#8212; not a proven one.</text>
-            </g>
-          </svg>
+      <li class="ledger-row rise">
+        <div class="ledger-text">
+          <h4>Scrape to Sheets</h4>
+          <p>A config file describes the page; the scraper writes CSV or appends to a Google Sheet.</p>
+          <p class="work-meta"><strong>Proves:</strong> extraction driven by configuration rather than by code per site, on the Python standard library alone.</p>
+          <p class="work-meta">Python standard library · CSV · Google Sheets</p>
+          <p class="work-links"><a class="link" href="scrape-to-sheets/">Open it</a> <a class="link" href="https://github.com/hadivarp/scrape-to-sheets">Source</a></p>
+        </div>
+        <figure class="ledger-shot">
+          <video src="assets/shots/scraper-run.mp4" poster="assets/shots/scraper-run-poster.png"
+                 width="920" height="300" muted loop autoplay playsinline
+                 aria-label="A terminal running the scraper across three catalogue pages and writing sixty rows to CSV."></video>
+          <figcaption>The scraper recorded as it ran. Sixty rows from three pages, nothing installed.</figcaption>
         </figure>
       </li>
 
