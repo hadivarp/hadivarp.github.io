@@ -134,6 +134,69 @@
       </figure>
     </article>
 
+    <article class="lead-work rise" aria-labelledby="h-frb">
+      <div class="lead-work-text col--set">
+        <h3 id="h-frb">Fraud Rule Backtester</h3>
+        <p>Fraud teams run rule sets nobody has costed. Six detection rules were written, then made to compete for one alert queue instead of being tuned one at a time, and measured against a holdout sealed until the method was frozen.</p>
+        <p><strong>What it proves.</strong> The test was built to be able to return a negative result, and it did. Costing six rules down to two left a set that lost to a one-line amount threshold by 1.4 points of case recall, interval 0.4 to 2.6. The decision rule and the budget were written down and committed before the holdout was opened.</p>
+        <p>Two of the seven rule families were published as measured nulls rather than quietly dropped, after an audit that asks whether the data can support a rule at all before any threshold is chosen. A second look at the holdout, caused by a bug in my own allocator, is disclosed at the top of the README rather than buried in it.</p>
+        <p class="work-meta">Python standard library &#183; synthetic data (Sparkov, MIT) &#183; no keys, no accounts</p>
+        <p class="work-links"><a class="link" href="https://hadivarp.github.io/fraud-rule-backtester/">Read the results</a> <a class="link" href="https://github.com/hadivarp/fraud-rule-backtester">Method and source</a></p>
+      </div>
+      <figure class="lead-work-shot">
+        <svg viewBox="0 0 720 440" role="img" width="720" height="440"
+             aria-label="Case recall on a sealed holdout at 25 alerts per 1,000 accounts per day. A one-line amount threshold reaches 85.5 percent, 95% interval 81.8 to 88.5. A logistic regression reaches 84.8 percent, interval 81.1 to 87.8. The two frozen rules reach 84.1 percent, interval 80.3 to 87.2. A paired bootstrap puts the baseline ahead of the rules by 1.4 points with an interval of 0.4 to 2.6, which excludes zero.">
+          <style>
+            .frb text { font-family: var(--mono); }
+            .frb .bg { fill: var(--surface); }
+            .frb .ttl { fill: var(--ink); font-size: 19px; }
+            .frb .sub { fill: var(--muted); font-size: 13px; }
+            .frb .lab { fill: var(--ink); font-size: 13px; }
+            .frb .val { fill: var(--ink); font-size: 15px; text-anchor: middle; }
+            .frb .tick { fill: var(--faint); font-size: 12px; text-anchor: middle; }
+            .frb .foot { fill: var(--muted); font-size: 12.5px; }
+            .frb .ci { stroke: var(--muted); stroke-width: 2; }
+            .frb .dot { fill: var(--control); }
+            .frb .dot.win { fill: var(--accent); }
+            .frb .axis { stroke: var(--control); stroke-width: 1; }
+          </style>
+          <g class="frb">
+            <rect class="bg" x="0" y="0" width="720" height="440" rx="4"/>
+            <text class="ttl" x="40" y="52">The rules lost, by 1.4 points</text>
+            <text class="sub" x="40" y="76">Case recall, sealed holdout, 25 alerts per 1,000 accounts per day</text>
+
+            <text class="lab" x="40" y="155">One line of code</text>
+            <text class="val" x="463" y="134">85.5%</text>
+            <line class="ci" x1="330" y1="150" x2="574" y2="150"/>
+            <line class="ci" x1="330" y1="144" x2="330" y2="156"/>
+            <line class="ci" x1="574" y1="144" x2="574" y2="156"/>
+            <circle class="dot win" cx="463" cy="150" r="6"/>
+            <text class="lab" x="40" y="223">Logistic regression</text>
+            <text class="val" x="438" y="202">84.8%</text>
+            <line class="ci" x1="303" y1="218" x2="551" y2="218"/>
+            <line class="ci" x1="303" y1="212" x2="303" y2="224"/>
+            <line class="ci" x1="551" y1="212" x2="551" y2="224"/>
+            <circle class="dot" cx="438" cy="218" r="6"/>
+            <text class="lab" x="40" y="291">The two frozen rules</text>
+            <text class="val" x="412" y="270">84.1%</text>
+            <line class="ci" x1="275" y1="286" x2="528" y2="286"/>
+            <line class="ci" x1="275" y1="280" x2="275" y2="292"/>
+            <line class="ci" x1="528" y1="280" x2="528" y2="292"/>
+            <circle class="dot" cx="412" cy="286" r="6"/>
+
+            <line class="axis" x1="190" y1="322" x2="630" y2="322"/>
+            <text class="tick" x="263" y="342">80%</text>
+            <text class="tick" x="447" y="342">85%</text>
+            <text class="tick" x="630" y="342">90%</text>
+
+            <text class="foot" x="40" y="376">Paired bootstrap over 862 accounts. The baseline beats the rules</text>
+            <text class="foot" x="40" y="396">by 1.4 points, interval 0.4 to 2.6 &#8212; it excludes zero, so this is</text>
+            <text class="foot" x="40" y="416">a loss, not a tie. The model ties the baseline on 45% fewer alerts.</text>
+          </g>
+        </svg>
+      </figure>
+    </article>
+
     <article class="lead-work rise" aria-labelledby="h-ps">
       <div class="lead-work-text col--set">
         <h3 id="h-ps">Pool Scout</h3>
@@ -175,71 +238,10 @@
     </div>
 
 
-    <h3 class="ledger-head col--set rise">Five smaller ones, all live</h3>
+    <h3 class="ledger-head col--set rise">Four smaller ones, all live</h3>
     <ol class="ledger" role="list">
 
 
-      <li class="ledger-row rise">
-        <div class="ledger-text">
-          <h4>Fraud Rule Backtester</h4>
-          <p>Fraud teams run rule sets nobody has costed. Six detection rules were written, then made to compete for one alert queue instead of being tuned one at a time &#8212; and measured against a holdout sealed until the method was frozen.</p>
-          <p class="work-meta"><strong>Proves:</strong> the test was written to be able to return a negative result, and did. Costing six rules down to two left a set that lost to a one-line amount threshold by 1.4 points of case recall, interval 0.4 to 2.6. Two rules were published as measured nulls, and a second look at the holdout &#8212; caused by a bug in the author's own code &#8212; is disclosed at the top of the README rather than buried.</p>
-          <p class="work-meta">Python standard library &#183; synthetic data (Sparkov, MIT) &#183; no keys, no accounts</p>
-          <p class="work-links"><a class="link" href="https://hadivarp.github.io/fraud-rule-backtester/">Read the results</a> <a class="link" href="https://github.com/hadivarp/fraud-rule-backtester">Method and source</a></p>
-        </div>
-        <figure class="ledger-shot">
-          <svg viewBox="0 0 720 440" role="img" width="720" height="440"
-               aria-label="Case recall on a sealed holdout at 25 alerts per 1,000 accounts per day. A one-line amount threshold reaches 85.5 percent, 95% interval 81.8 to 88.5. A logistic regression reaches 84.8 percent, interval 81.1 to 87.8. The two frozen rules reach 84.1 percent, interval 80.3 to 87.2. A paired bootstrap puts the baseline ahead of the rules by 1.4 points with an interval of 0.4 to 2.6, which excludes zero.">
-            <style>
-              .frb text { font-family: var(--mono); }
-              .frb .bg { fill: var(--surface); }
-              .frb .ttl { fill: var(--ink); font-size: 19px; }
-              .frb .sub { fill: var(--muted); font-size: 13px; }
-              .frb .lab { fill: var(--ink); font-size: 13px; }
-              .frb .val { fill: var(--ink); font-size: 15px; text-anchor: middle; }
-              .frb .tick { fill: var(--faint); font-size: 12px; text-anchor: middle; }
-              .frb .foot { fill: var(--muted); font-size: 12.5px; }
-              .frb .ci { stroke: var(--muted); stroke-width: 2; }
-              .frb .dot { fill: var(--control); }
-              .frb .dot.win { fill: var(--accent); }
-              .frb .axis { stroke: var(--control); stroke-width: 1; }
-            </style>
-            <g class="frb">
-              <rect class="bg" x="0" y="0" width="720" height="440" rx="4"/>
-              <text class="ttl" x="40" y="52">The rules lost, by 1.4 points</text>
-              <text class="sub" x="40" y="76">Case recall, sealed holdout, 25 alerts per 1,000 accounts per day</text>
-
-              <text class="lab" x="40" y="155">One line of code</text>
-              <text class="val" x="463" y="134">85.5%</text>
-              <line class="ci" x1="330" y1="150" x2="574" y2="150"/>
-              <line class="ci" x1="330" y1="144" x2="330" y2="156"/>
-              <line class="ci" x1="574" y1="144" x2="574" y2="156"/>
-              <circle class="dot win" cx="463" cy="150" r="6"/>
-              <text class="lab" x="40" y="223">Logistic regression</text>
-              <text class="val" x="438" y="202">84.8%</text>
-              <line class="ci" x1="303" y1="218" x2="551" y2="218"/>
-              <line class="ci" x1="303" y1="212" x2="303" y2="224"/>
-              <line class="ci" x1="551" y1="212" x2="551" y2="224"/>
-              <circle class="dot" cx="438" cy="218" r="6"/>
-              <text class="lab" x="40" y="291">The two frozen rules</text>
-              <text class="val" x="412" y="270">84.1%</text>
-              <line class="ci" x1="275" y1="286" x2="528" y2="286"/>
-              <line class="ci" x1="275" y1="280" x2="275" y2="292"/>
-              <line class="ci" x1="528" y1="280" x2="528" y2="292"/>
-              <circle class="dot" cx="412" cy="286" r="6"/>
-
-              <line class="axis" x1="190" y1="322" x2="630" y2="322"/>
-              <text class="tick" x="263" y="342">80%</text>
-              <text class="tick" x="447" y="342">85%</text>
-              <text class="tick" x="630" y="342">90%</text>
-
-              <text class="foot" x="40" y="376">Paired bootstrap over 862 accounts. The baseline beats the rules</text>
-              <text class="foot" x="40" y="396">by 1.4 points, interval 0.4 to 2.6 &#8212; it excludes zero, so this is</text>
-              <text class="foot" x="40" y="416">a loss, not a tie. The model ties the baseline on 45% fewer alerts.</text>
-            </g>
-          </svg>
-        </figure>
-      </li>
 
       <li class="ledger-row rise">
         <div class="ledger-text">
